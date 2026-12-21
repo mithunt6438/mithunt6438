@@ -4,12 +4,15 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=720&lines=Windows+Desktop+Developer+%26+Tool+Builder;C%23+%2F+.NET+%E2%80%A2+GPU+AI+Background+Matting+%E2%80%A2+DirectShow;Deterministic+Zero-AI+Verification+Apps+%26+Standalone+Installers" alt="Animated Role Typing" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1100&color=38BDF8&center=true&vCenter=true&width=760&lines=Windows+Desktop+Developer+%26+Diagnostics+Engineer;C%23+%2F+.NET+%E2%80%A2+Crash+Forensics+%26+24%2F7+Malware+Monitoring;GPU+AI+Background+Matting+%E2%80%A2+DirectShow+%E2%80%A2+Deterministic+Tools" alt="Animated Role Typing" />
 
 <br/>
 
 <a href="https://github.com/mithunt6438?tab=repositories">
-  <img src="https://img.shields.io/badge/Public_Projects-3_Featured-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Public Projects" />
+  <img src="https://img.shields.io/badge/Public_Projects-4_Featured-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="Public Projects" />
+</a>
+<a href="https://github.com/mithunt6438/PC-Doctor-AI/releases/latest">
+  <img src="https://img.shields.io/badge/PC_Doctor_AI-v1.0.3-38BDF8?style=for-the-badge&logo=windows&logoColor=white" alt="PC Doctor AI Release" />
 </a>
 <a href="https://github.com/mithunt6438/Vision-CAM-Installer/releases/latest">
   <img src="https://img.shields.io/badge/Vision_CAM-v2.1.1-10B981?style=for-the-badge&logo=windows&logoColor=white" alt="Vision CAM Release" />
@@ -27,13 +30,14 @@
 
 ### 👨‍💻 About Me
 
-I am **MITHUN T** (`@mithunt6438`), building focused **Windows 10/11 desktop applications**, real-time **virtual camera & computer-vision tools**, and **100% deterministic verification software** packaged into clean standalone installers.
+I am **MITHUN T** (`@mithunt6438`), building **Windows 10/11 system diagnostics**, **24/7 security & crash forensics services**, **real-time virtual camera / computer-vision tools**, and **deterministic desktop utilities** packaged into standalone `.exe` installers.
 
 | 🎯 Focus Area | ⚡ What I Build & Ship Publicly |
 | :--- | :--- |
+| **Crash Forensics & 24/7 Security** | Windows Worker Services (`LocalSystem`), `WinDbg`/`cdb.exe` + `MDMP` crash analysis, SMART & hardware telemetry, and real-time malware/persistence monitoring with email alerting. |
 | **Virtual Camera & Computer Vision** | Real-time DirectShow Softcam apps with ONNX DirectML GPU matting, looping pre-recorded video playback, and OpenCvSharp transition effects. |
 | **Deterministic Desktop Utilities** | Zero-AI, rule-driven Windows desktop tools engineered for predictable local verification and reliability. |
-| **One-Click Windows Distribution** | Self-contained `x64` installers (`Inno Setup` / GitHub Releases) so anyone on Windows 10/11 can install and run without manual SDK setup. |
+| **One-Click Windows Distribution** | Self-contained `x64` installers (`PcDoctorAI-Setup.exe`, `Inno Setup`, GitHub Releases + SHA-256 verification) with zero manual SDK setup. |
 
 ---
 
@@ -42,15 +46,16 @@ I am **MITHUN T** (`@mithunt6438`), building focused **Windows 10/11 desktop app
 <div align="center">
 
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-<img src="https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
+<img src="https://img.shields.io/badge/.NET_8_%2F_.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt=".NET" />
 <img src="https://img.shields.io/badge/Windows_10%2F11_x64-0078D6?style=for-the-badge&logo=windows11&logoColor=white" alt="Windows 10/11" />
-<img src="https://img.shields.io/badge/WPF_Desktop-0F172A?style=for-the-badge&logo=windows&logoColor=38BDF8" alt="WPF" />
+<img src="https://img.shields.io/badge/WPF_MVVM-0F172A?style=for-the-badge&logo=windows&logoColor=38BDF8" alt="WPF" />
+<img src="https://img.shields.io/badge/SQLite_WAL-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+<img src="https://img.shields.io/badge/WinDbg_%2F_MDMP-1E293B?style=for-the-badge&logo=windows&logoColor=10B981" alt="WinDbg" />
 <img src="https://img.shields.io/badge/ONNX_Runtime_%2B_DirectML-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX Runtime" />
 <img src="https://img.shields.io/badge/OpenCvSharp-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
 <img src="https://img.shields.io/badge/DirectShow_Softcam-1E293B?style=for-the-badge&logo=ffmpeg&logoColor=22D3EE" alt="DirectShow" />
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Inno_Setup-065F46?style=for-the-badge&logo=files&logoColor=34D399" alt="Inno Setup" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
 
 </div>
 
@@ -60,26 +65,32 @@ I am **MITHUN T** (`@mithunt6438`), building focused **Windows 10/11 desktop app
 
 <div align="center">
 
-| <a href="https://github.com/mithunt6438/Vision-CAM"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-vision-cam.svg" width="110" height="110" alt="Vision CAM"/><br/><b>Vision-CAM</b></a> | <a href="https://github.com/mithunt6438/Vision-CAM-Installer"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-vision-installer.svg" width="110" height="110" alt="Vision CAM Installer"/><br/><b>Vision-CAM-Installer</b></a> | <a href="https://github.com/mithunt6438/tn-land-loan-checker"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-tn-land.svg" width="110" height="110" alt="TN Land and Loan Checker"/><br/><b>tn-land-loan-checker</b></a> |
-| :---: | :---: | :---: |
-| `C#` · `.NET 10` · `GPL-3.0` | `Windows x64 Installer` · `v2.1.1` | `Windows Desktop` · `v1.0.0` |
-| Virtual Camera + AI Matting + 55 Teleport Effects | Official Standalone Installer (`99.98 MB`) | 100% Deterministic TN Land & Loan Checker |
+| <a href="https://github.com/mithunt6438/PC-Doctor-AI"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-pc-doctor.svg" width="110" height="110" alt="PC Doctor AI"/><br/><b>PC-Doctor-AI</b></a> | <a href="https://github.com/mithunt6438/Vision-CAM"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-vision-cam.svg" width="110" height="110" alt="Vision CAM"/><br/><b>Vision-CAM</b></a> | <a href="https://github.com/mithunt6438/Vision-CAM-Installer"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-vision-installer.svg" width="110" height="110" alt="Vision CAM Installer"/><br/><b>Vision-CAM-Installer</b></a> | <a href="https://github.com/mithunt6438/tn-land-loan-checker"><img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/logo-tn-land.svg" width="110" height="110" alt="TN Land and Loan Checker"/><br/><b>tn-land-loan-checker</b></a> |
+| :---: | :---: | :---: | :---: |
+| `C#` · `.NET 8` · `v1.0.3` | `C#` · `.NET 10` · `GPL-3.0` | `Windows x64 Installer` · `v2.1.1` | `Windows Desktop` · `v1.0.0` |
+| Crash Forensics, Hardware & 24/7 Security Shield | Virtual Camera + AI Matting + 55 Teleport Effects | Official Standalone Installer (`99.98 MB`) | 100% Deterministic TN Land & Loan Checker |
 
 </div>
 
-#### 1. [`mithunt6438/Vision-CAM`](https://github.com/mithunt6438/Vision-CAM) — Windows Virtual Camera & AI Background Studio
+#### 1. [`mithunt6438/PC-Doctor-AI`](https://github.com/mithunt6438/PC-Doctor-AI) — Crash Investigation, Hardware Diagnostics & 24/7 Security Shield (`v1.0.3`)
+* **Primary Stack:** C# (`.NET 8`), WPF Dark Dashboard (MVVM), Windows Worker Service (`PcDoctorAIService`), SQLite (`WAL`), `LibreHardwareMonitorLib`, `WinDbg` (`cdb.exe`) + native `MDMP` parser, `WinVerifyTrust`, `QuestPDF`, GitHub Actions CI/CD.
+* **Disclosed Public Capabilities:**
+  * **Crash & BSOD Forensics:** Correlates BugChecks (`Minidump` / `MEMORY.DMP`), pre-crash hardware telemetry, SMART disk health, Event Logs, and recent driver/update changes across 9 failure domains with calibrated confidence & PDF/ZIP bundle export.
+  * **24/7 Malware & Persistence Monitor:** Watches `Temp`/`Public`/`Startup` `.exe` drops (`FileSystemWatcher`), verifies Authenticode & Windows Security Catalog signatures (`WinVerifyTrust` + `CryptCATAdmin`), inspects decoded `-EncodedCommand` LOLBins, tracks Run/Service/Task/Winlogon/IFEO persistence & Microsoft Defender status, and shows Security Shield alerts when the dashboard opens.
+  * **Always-Active Outbox & Silent Boot Auto-Update:** DPAPI-encrypted SMTP alerting (`AlertOutbox` offline queue) and once-per-boot SHA-256 verified updates via [`PcDoctorAI-Setup.exe`](https://github.com/mithunt6438/PC-Doctor-AI/releases/latest).
+
+#### 2. [`mithunt6438/Vision-CAM`](https://github.com/mithunt6438/Vision-CAM) — Windows Virtual Camera & AI Background Studio
 * **Primary Stack:** C# (`.NET 10`), WPF Desktop, DirectShow Softcam (`1280×720 @ 30 fps`), ONNX Runtime + DirectML (GPU with CPU fallback), OpenCvSharp, PowerShell, Inno Setup.
 * **Disclosed Public Capabilities:**
   * Streams built-in webcams, USB cameras, or **pre-recorded looping videos** (`.mp4`, `.mov`, `.avi`, `.mkv`, `.webm`, hotkey `P`) directly into Google Meet, Microsoft Teams, Zoom, Discord, and OBS.
   * Real-time GPU-accelerated **AI background replacement** bundled with **57 built-in 16:9 scenes** plus custom image/video uploads.
-  * **55 OpenCvSharp teleport animations** (hotkey `T`) across 7 families (Classic/Sci-Fi, Energy Auras, Slice Wipes, Particle Bursts, Distortion Warps, Holo HUD/Thermal/X-Ray, and Elemental Strikes) and **11 UI languages**.
-* **License:** GNU GPL v3.0.
+  * **55 OpenCvSharp teleport animations** (hotkey `T`) across 7 families and **11 UI languages** (`GNU GPL v3.0`).
 
-#### 2. [`mithunt6438/Vision-CAM-Installer`](https://github.com/mithunt6438/Vision-CAM-Installer) — Official Installer Distribution (`v2.1.1`)
+#### 3. [`mithunt6438/Vision-CAM-Installer`](https://github.com/mithunt6438/Vision-CAM-Installer) — Official Installer Distribution (`v2.1.1`)
 * **Purpose:** Public release distribution channel for compiled standalone **Windows 10/11 (x64)** builds of Vision CAM.
 * **Latest Asset:** [`Vision-CAM-Setup-2.1.1.exe` (`99.98 MB`)](https://github.com/mithunt6438/Vision-CAM-Installer/releases/latest/download/Vision-CAM-Setup-2.1.1.exe) — GPL v3.0.
 
-#### 3. [`mithunt6438/tn-land-loan-checker`](https://github.com/mithunt6438/tn-land-loan-checker) — TN Land & Loan Checker (`v1.0.0`)
+#### 4. [`mithunt6438/tn-land-loan-checker`](https://github.com/mithunt6438/tn-land-loan-checker) — TN Land & Loan Checker (`v1.0.0`)
 * **Purpose:** **100% Deterministic (Zero-AI)** Windows 10/11 (64-bit) desktop application for Tamil Nadu land & loan verification.
 * **Latest Release:** [`TN-Land-Loan-Checker-by-MITHUN-T-Setup-1.0.0.exe`](https://github.com/mithunt6438/tn-land-loan-checker/releases/latest) (requires Windows 10/11 x64, internet connection, and Edge/Chrome).
 
@@ -99,5 +110,5 @@ I am **MITHUN T** (`@mithunt6438`), building focused **Windows 10/11 desktop app
 ---
 
 <div align="center">
-  <sub>Only public repositories and public release metadata are disclosed on this profile.</sub>
+  <sub>Only public repositories and public release metadata are disclosed on this profile. No credentials or private repositories are exposed.</sub>
 </div>
