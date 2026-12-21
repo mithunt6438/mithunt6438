@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="GeoAlarm Animated Logo">
+  <defs>
+    <linearGradient id="gaBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#3B0764"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="url(#gaBg)" stroke="#334155" stroke-width="2"/>
+  <!-- Expanding geofence radar rings -->
+  <circle cx="60" cy="68" r="14" fill="none" stroke="#38BDF8" stroke-width="2">
+    <animate attributeName="r" values="12;40;12" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.9;0.05;0.9" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="68" r="24" fill="none" stroke="#F43F5E" stroke-width="2" opacity="0.6">
+    <animate attributeName="r" values="18;44;18" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;0.05;0.8" dur="2.8s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Location Pin + Alarm Core -->
+  <path d="M60 24 C46 24 36 34 36 48 C36 65 60 88 60 88 C60 88 84 65 84 48 C84 34 74 24 60 24 Z" fill="#0F172A" stroke="#F43F5E" stroke-width="2.6"/>
+  <circle cx="60" cy="48" r="9" fill="#38BDF8">
+    <animate attributeName="r" values="7;10;7" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+</svg>

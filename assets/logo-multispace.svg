@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="MultiSpace Animated Logo">
+  <defs>
+    <linearGradient id="msBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="msGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3DDC84"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="url(#msBg)" stroke="#334155" stroke-width="2"/>
+  <circle cx="60" cy="60" r="44" fill="none" stroke="url(#msGrad)" stroke-width="2.2" stroke-dasharray="28 18" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="8s" repeatCount="indefinite"/>
+  </circle>
+  <!-- Back cloned workspace card -->
+  <rect x="44" y="30" width="44" height="52" rx="9" fill="#0F172A" stroke="#38BDF8" stroke-width="2.2">
+    <animateTransform attributeName="transform" type="translate" values="0,0;3,-3;0,0" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Front primary workspace card -->
+  <rect x="32" y="40" width="44" height="52" rx="9" fill="#111827" stroke="#3DDC84" stroke-width="2.4">
+    <animateTransform attributeName="transform" type="translate" values="0,0;-3,3;0,0" dur="2.6s" repeatCount="indefinite"/>
+  </rect>
+  <!-- Briefcase / Work Profile emblem -->
+  <rect x="44" y="59" width="20" height="15" rx="3" fill="none" stroke="#3DDC84" stroke-width="2"/>
+  <path d="M50 59 V55 H58 V59" fill="none" stroke="#3DDC84" stroke-width="2"/>
+</svg>
