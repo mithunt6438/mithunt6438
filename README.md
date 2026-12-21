@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/hero-banner.svg" alt="MITHUN T — mithunt6438" width="100%" />
+<img src="https://raw.githubusercontent.com/mithunt6438/mithunt6438/main/assets/hero-banner.svg?v=2" alt="MITHUN T — mithunt6438" width="100%" />
 
 <br/>
 
