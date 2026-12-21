@@ -18,13 +18,13 @@
   <rect width="900" height="200" rx="16" fill="url(#bgGrad)"/>
   <rect width="900" height="200" rx="16" fill="url(#grid)" opacity="0.55"/>
 
-  <!-- Animated corner scanline beam -->
-  <rect x="-200" y="0" width="180" height="200" fill="url(#accentGrad)" opacity="0.06">
-    <animate attributeName="x" from="-200" to="950" dur="5.5s" repeatCount="indefinite"/>
+  <!-- Subtle animated scanline beam -->
+  <rect x="-200" y="0" width="160" height="200" fill="url(#accentGrad)" opacity="0.06">
+    <animate attributeName="x" from="-200" to="960" dur="5.5s" repeatCount="indefinite"/>
   </rect>
 
   <!-- Animated orbital emblem on left -->
-  <g transform="translate(110,100)">
+  <g transform="translate(105,100)">
     <circle r="48" fill="none" stroke="#1E293B" stroke-width="2"/>
     <circle r="48" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-dasharray="70 230" stroke-linecap="round">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="7s" repeatCount="indefinite"/>
@@ -33,45 +33,46 @@
       <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="5s" repeatCount="indefinite"/>
     </circle>
     <polygon points="0,-20 17,-10 17,10 0,20 -17,10 -17,-10" fill="#0F172A" stroke="#38BDF8" stroke-width="2"/>
-    <text x="0" y="6" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">M</text>
+    <text x="0" y="6" text-anchor="middle" fill="#F8FAFC" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" font-weight="700">M</text>
   </g>
 
-  <!-- Main Header Text -->
-  <text x="190" y="82" fill="#F8FAFC" font-family="Segoe UI, Ubuntu, sans-serif" font-size="36" font-weight="800" letter-spacing="1.5">MITHUN T</text>
-  <rect x="385" y="57" width="138" height="28" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
-  <text x="454" y="76" text-anchor="middle" fill="#38BDF8" font-family="Consolas, monospace" font-size="14" font-weight="700">@mithunt6438</text>
+  <!-- Name on left, handle pill pinned cleanly on right -->
+  <text x="188" y="80" fill="#F8FAFC" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="1.5">MITHUN T</text>
 
-  <text x="190" y="116" fill="#94A3B8" font-family="Segoe UI, Ubuntu, sans-serif" font-size="16.5" font-weight="500">Windows Desktop Systems  ·  C# / .NET  ·  Computer Vision  ·  Deterministic Tools</text>
+  <rect x="692" y="54" width="156" height="30" rx="15" fill="#1E293B" stroke="#38BDF8" stroke-width="1.2"/>
+  <text x="770" y="74" text-anchor="middle" fill="#38BDF8" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="13.5" font-weight="700">@mithunt6438</text>
+
+  <text x="188" y="114" fill="#94A3B8" font-family="DejaVu Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="500">Windows Desktop Systems  ·  C# / .NET  ·  AI Vision  ·  Security Tooling</text>
 
   <!-- Animated signal wave bars on bottom right -->
-  <g transform="translate(765,132)">
+  <g transform="translate(788,134)">
     <rect x="0" y="10" width="6" height="20" rx="3" fill="#38BDF8">
-      <animate attributeName="height" values="10;28;10" dur="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="20;2;20" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="height" values="10;26;10" dur="1.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="18;2;18" dur="1.4s" repeatCount="indefinite"/>
     </rect>
-    <rect x="12" y="4" width="6" height="26" rx="3" fill="#818CF8">
-      <animate attributeName="height" values="26;10;26" dur="1.2s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="4;20;4" dur="1.2s" repeatCount="indefinite"/>
+    <rect x="12" y="4" width="6" height="24" rx="3" fill="#818CF8">
+      <animate attributeName="height" values="24;10;24" dur="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="4;18;4" dur="1.2s" repeatCount="indefinite"/>
     </rect>
-    <rect x="24" y="8" width="6" height="22" rx="3" fill="#22D3EE">
-      <animate attributeName="height" values="12;30;12" dur="1.6s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="18;0;18" dur="1.6s" repeatCount="indefinite"/>
+    <rect x="24" y="8" width="6" height="20" rx="3" fill="#22D3EE">
+      <animate attributeName="height" values="12;28;12" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="16;0;16" dur="1.6s" repeatCount="indefinite"/>
     </rect>
-    <rect x="36" y="14" width="6" height="16" rx="3" fill="#38BDF8">
+    <rect x="36" y="14" width="6" height="14" rx="3" fill="#38BDF8">
       <animate attributeName="height" values="22;8;22" dur="1.1s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="8;22;8" dur="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="6;20;6" dur="1.1s" repeatCount="indefinite"/>
     </rect>
-    <rect x="48" y="6" width="6" height="24" rx="3" fill="#818CF8">
-      <animate attributeName="height" values="14;28;14" dur="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="y" values="16;2;16" dur="1.5s" repeatCount="indefinite"/>
+    <rect x="48" y="6" width="6" height="22" rx="3" fill="#818CF8">
+      <animate attributeName="height" values="14;26;14" dur="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="14;2;14" dur="1.5s" repeatCount="indefinite"/>
     </rect>
   </g>
 
   <!-- Accent progress line -->
-  <rect x="190" y="140" width="520" height="3" rx="1.5" fill="#1E293B"/>
-  <rect x="190" y="140" width="140" height="3" rx="1.5" fill="url(#accentGrad)">
-    <animate attributeName="x" values="190;570;190" dur="4s" repeatCount="indefinite"/>
+  <rect x="188" y="138" width="540" height="3" rx="1.5" fill="#1E293B"/>
+  <rect x="188" y="138" width="150" height="3" rx="1.5" fill="url(#accentGrad)">
+    <animate attributeName="x" values="188;578;188" dur="4s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="190" y="168" fill="#64748B" font-family="Consolas, monospace" font-size="12.5">PUBLIC PORTFOLIO  //  OPEN-SOURCE RELEASES &amp; WINDOWS DESKTOP UTILITIES</text>
+  <text x="188" y="166" fill="#64748B" font-family="DejaVu Sans Mono, Consolas, monospace" font-size="12">PUBLIC PORTFOLIO  //  OPEN-SOURCE RELEASES &amp; WINDOWS DESKTOP UTILITIES</text>
 </svg>
