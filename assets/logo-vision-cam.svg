@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Vision CAM Animated Logo">
+  <defs>
+    <linearGradient id="vcBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="vcRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="24" fill="url(#vcBg)" stroke="#334155" stroke-width="2"/>
+  <circle cx="60" cy="60" r="42" fill="none" stroke="url(#vcRing)" stroke-width="3" stroke-dasharray="48 24" stroke-linecap="round">
+    <animateTransform attributeName="transform" type="rotate" from="0 60 60" to="360 60 60" dur="6s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="60" r="30" fill="#0B1220" stroke="#38BDF8" stroke-width="2"/>
+  <circle cx="60" cy="60" r="18" fill="none" stroke="#A855F7" stroke-width="2" stroke-dasharray="18 12">
+    <animateTransform attributeName="transform" type="rotate" from="360 60 60" to="0 60 60" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="60" cy="60" r="8" fill="#38BDF8">
+    <animate attributeName="r" values="7;10;7" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.8;1;0.8" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="92" cy="28" r="5" fill="#10B981">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
